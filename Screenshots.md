@@ -1,9 +1,9 @@
 <div align='center'>
 
-### ChromeOS Layout
+## ChromeOS Layout
 
-### macOS Layout
+## macOS Layout
 
-### Unity Layout
+## Unity Layout
 
 </div>
