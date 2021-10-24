@@ -1,3 +1,3 @@
 ### Dependencies
 
-[Latte](https://github.com/psifidotos)
+[Latte Dock](https://github.com/KDE/Latte-Dock)
